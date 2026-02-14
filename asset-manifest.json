@@ -1,0 +1,15 @@
+{
+  "files": {
+    "main.css": "/francis-react-portfolio/static/css/main.dc69598c.css",
+    "main.js": "/francis-react-portfolio/static/js/main.e5c00f7d.js",
+    "static/js/453.1ebeccac.chunk.js": "/francis-react-portfolio/static/js/453.1ebeccac.chunk.js",
+    "index.html": "/francis-react-portfolio/index.html",
+    "main.dc69598c.css.map": "/francis-react-portfolio/static/css/main.dc69598c.css.map",
+    "main.e5c00f7d.js.map": "/francis-react-portfolio/static/js/main.e5c00f7d.js.map",
+    "453.1ebeccac.chunk.js.map": "/francis-react-portfolio/static/js/453.1ebeccac.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.dc69598c.css",
+    "static/js/main.e5c00f7d.js"
+  ]
+}
